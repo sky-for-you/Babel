@@ -58,10 +58,15 @@
                 <div class="collapse {{ $isBookMenuActive ? 'show' : '' }}"
                      id="bookMenu">
                     <div class="submenu">
+                        <a href="{{ route('books.index') }}"
+                           class="sidebar-link {{ request()->routeIs('books.*') ? 'active' : '' }}">
+                            <i class="bi bi-journal-bookmark menu-icon"></i>
+                            <span>Ấn phẩm</span>
+                        </a>
                         <a href="{{ route('categories.index') }}"
                            class="sidebar-link {{ request()->routeIs('categories.*') ? 'active' : '' }}">
                             <i class="bi bi-tags menu-icon"></i>
-                            <span>Danh mục thể loại</span>
+                            <span>Thể loại</span>
                         </a>
                         <a href="{{ route('authors.index') }}"
                            class="sidebar-link {{ request()->routeIs('authors.*') ? 'active' : '' }}">
@@ -72,11 +77,6 @@
                            class="sidebar-link {{ request()->routeIs('publishers.*') ? 'active' : '' }}">
                             <i class="bi bi-building menu-icon"></i>
                             <span>Nhà xuất bản</span>
-                        </a>
-                        <a href="{{ route('books.index') }}"
-                           class="sidebar-link {{ request()->routeIs('books.*') ? 'active' : '' }}">
-                            <i class="bi bi-journal-bookmark menu-icon"></i>
-                            <span>Danh sách sách</span>
                         </a>
                     </div>
                 </div>
