@@ -108,7 +108,7 @@
         <div class="col-lg-6">
             <div class="card border-0 shadow-sm h-100">
                 <div class="card-header bg-white py-3 border-0">
-                    <h6 class="fw-bold text-primary mb-0"><i class="bi bi-trophy me-2"></i> Top 5 sách mượn nhiều nhất</h6>
+                    <h6 class="fw-bold text-primary mb-0">5 sách mượn nhiều nhất</h6>
                 </div>
                 <div class="card-body p-0">
                     <div class="table-responsive">
@@ -143,7 +143,7 @@
         <div class="col-lg-6">
             <div class="card border-0 shadow-sm h-100">
                 <div class="card-header bg-white py-3 border-0">
-                    <h6 class="fw-bold text-danger mb-0"><i class="bi bi-clock-history me-2"></i> Phiếu mượn quá hạn</h6>
+                    <h6 class="fw-bold text-danger mb-0">Phiếu mượn quá hạn</h6>
                 </div>
                 <div class="card-body p-0">
                     <div class="table-responsive">
