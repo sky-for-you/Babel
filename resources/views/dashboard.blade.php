@@ -8,7 +8,7 @@
     <div class="card border-0 shadow-sm mb-4" style="background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #06b6d4 100%); color: #fff; border-radius: 16px;">
         <div class="card-body p-4 d-flex flex-wrap justify-content-between align-items-center gap-3">
             <div>
-                <h4 class="fw-bold mb-1 text-white">Xin chào, {{ auth()->user()->name ?? 'Thủ thư' }} 👋</h4>
+                <h4 class="fw-bold mb-1 text-white">Xin chào, {{ auth()->user()->name ?? 'Thủ thư' }} </h4>
                 <p class="mb-0 text-white opacity-75">Chúc bạn một ngày làm việc hiệu quả. Dưới đây là tình hình thư viện hôm nay.</p>
             </div>
             <div class="d-flex gap-2 flex-wrap">
@@ -33,9 +33,6 @@
                         <h2 class="fw-bold text-dark mb-0">{{ number_format($totalBooks) }}</h2>
                         <small class="text-muted">Ấn phẩm khác nhau</small>
                     </div>
-                    <div class="bg-primary bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center" style="width: 52px; height: 52px;">
-                        <i class="bi bi-book-half fs-4 text-primary"></i>
-                    </div>
                 </div>
             </div>
         </div>
@@ -46,9 +43,6 @@
                         <p class="text-muted mb-2 fw-semibold">Tổng số lượng sách</p>
                         <h2 class="fw-bold text-dark mb-0">{{ number_format($totalQuantity) }}</h2>
                         <small class="text-muted">Ấn phẩm trong kho</small>
-                    </div>
-                    <div class="bg-info bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center" style="width: 52px; height: 52px;">
-                        <i class="bi bi-collection fs-4 text-info"></i>
                     </div>
                 </div>
             </div>
@@ -61,9 +55,6 @@
                         <h2 class="fw-bold text-dark mb-0">{{ number_format($totalReaders) }}</h2>
                         <small class="text-muted">Độc giả đăng ký</small>
                     </div>
-                    <div class="bg-success bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center" style="width: 52px; height: 52px;">
-                        <i class="bi bi-people fs-4 text-success"></i>
-                    </div>
                 </div>
             </div>
         </div>
@@ -75,9 +66,6 @@
                         <h2 class="fw-bold text-dark mb-0">{{ number_format($totalBorrowings) }}</h2>
                         <small class="text-muted">Tất cả giao dịch</small>
                     </div>
-                    <div class="bg-secondary bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center" style="width: 52px; height: 52px;">
-                        <i class="bi bi-journal-text fs-4 text-secondary"></i>
-                    </div>
                 </div>
             </div>
         </div>
@@ -88,11 +76,8 @@
                 <div class="card-body d-flex justify-content-between align-items-center">
                     <div>
                         <p class="text-muted mb-2 fw-semibold">Sách chưa được trả</p>
-                        <h2 class="fw-bold text-warning mb-0">{{ number_format($borrowedBooks) }}</h2>
+                        <h2 class="fw-bold text-dark mb-0">{{ number_format($borrowedBooks) }}</h2>
                         <small class="text-muted">Đang nằm ngoài thư viện</small>
-                    </div>
-                    <div class="bg-warning bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center" style="width: 52px; height: 52px;">
-                        <i class="bi bi-arrow-up-right-circle fs-4 text-warning"></i>
                     </div>
                 </div>
             </div>
@@ -102,11 +87,8 @@
                 <div class="card-body d-flex justify-content-between align-items-center">
                     <div>
                         <p class="text-muted mb-2 fw-semibold">Phiếu mượn quá hạn</p>
-                        <h2 class="fw-bold text-danger mb-0">{{ number_format($overdueCount) }}</h2>
+                        <h2 class="fw-bold text-dark mb-0">{{ number_format($overdueCount) }}</h2>
                         <small class="text-muted">Cần xử lý gấp</small>
-                    </div>
-                    <div class="bg-danger bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center" style="width: 52px; height: 52px;">
-                        <i class="bi bi-exclamation-triangle fs-4 text-danger"></i>
                     </div>
                 </div>
             </div>
