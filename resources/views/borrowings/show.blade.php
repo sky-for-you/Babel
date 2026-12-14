@@ -2,7 +2,6 @@
 
 @section('title', 'Chi tiết phiếu mượn')
 @section('page-name', 'Chi tiết phiếu mượn')
-
 @push('styles')
 <style>
 @media print {
@@ -17,7 +16,6 @@
 .print-header { display: none; }
 </style>
 @endpush
-
 @section('content')
 
 <div class="container-fluid">
@@ -33,11 +31,9 @@
             <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
         </div>
     @endif
-
-    {{-- Header chỉ hiện khi in --}}
     <div class="print-header">
-        <h4 class="fw-bold mb-1">THƯ VIỆN VKU</h4>
-        <h5 class="mb-1">PHIẾU MƯỢN SÁCH</h5>
+        <h4 class="fw-bold mb-1">THƯ VIỆN Babel</h4>
+        <h5 class="mb-1">Phiếu mượn sách</h5>
         <p class="mb-0 small">Mã phiếu: <strong>{{ $borrowing->borrowing_code }}</strong></p>
     </div>
 
@@ -50,10 +46,10 @@
         </div>
         <div class="d-flex gap-2">
             <button type="button" class="btn btn-outline-dark" onclick="window.print()">
-                <i class="bi bi-printer me-1"></i> In phiếu
+                In phiếu
             </button>
             <a href="{{ route('borrowings.index') }}" class="btn btn-secondary">
-                <i class="bi bi-arrow-left me-1"></i> Quay lại
+                Quay lại
             </a>
         </div>
     </div>
@@ -85,7 +81,7 @@
                 </div>
                 <div class="col-md-6">
                     <small class="text-muted">Hạn trả</small>
-                    <div class="fw-semibold text-danger">
+                    <div class="fw-semibold text-dark">
                         {{ \Carbon\Carbon::parse($borrowing->due_date)->format('d/m/Y') }}
                     </div>
                 </div>
@@ -94,13 +90,13 @@
                     <div>
                         @switch($borrowing->status)
                             @case('Borrowing')
-                                <span class="badge bg-primary">Đang mượn</span> @break
+                                <span>Đang mượn</span> @break
                             @case('PartiallyReturned')
-                                <span class="badge bg-warning text-dark">Trả một phần</span> @break
+                                <span>Trả một phần</span> @break
                             @case('Completed')
-                                <span class="badge bg-success">Đã hoàn trả</span> @break
+                                <span>Đã hoàn trả</span> @break
                             @case('Cancelled')
-                                <span class="badge bg-secondary">Đã hủy</span> @break
+                                <span>Đã hủy</span> @break
                         @endswitch
                     </div>
                 </div>
